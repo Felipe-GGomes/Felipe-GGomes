@@ -6,6 +6,12 @@
 
 <div align="center">
 
+[![Read in English](https://img.shields.io/badge/Read%20in-English-3776AB?style=for-the-badge&logo=googletranslate&logoColor=white)](README.en.md)
+
+</div>
+
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=3776AB&center=true&vCenter=true&width=520&lines=QA+que+est%C3%A1+sempre+aprendendo+a+programar;Java+%7C+Python+%7C+SQL;Back-end+e+banco+de+dados" alt="Frases animadas"/>
 
 </div>
@@ -57,7 +63,7 @@ Agora estou estudando **FastAPI** e **Java**, e quero crescer como desenvolvedor
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Felipe-GGomes&show_icons=true&hide_border=true&bg_color=00000000&title_color=3776AB&icon_color=3776AB&text_color=8b949e&count_private=true" alt="Estatísticas"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-GGomes&layout=compact&hide_border=true&bg_color=00000000&title_color=3776AB&text_color=8b949e" alt="Linguagens mais usadas"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-GGomes&layout=compact&hide=jupyter%20notebook&hide_border=true&bg_color=00000000&title_color=3776AB&text_color=8b949e" alt="Linguagens mais usadas"/>
 
 <img src="https://streak-stats.demolab.com?user=Felipe-GGomes&hide_border=true&background=00000000&stroke=3776AB&ring=3776AB&fire=3776AB&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e" alt="Sequência de commits"/>
 
@@ -75,7 +81,7 @@ Agora estou estudando **FastAPI** e **Java**, e quero crescer como desenvolvedor
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/felipegabriel-gomes/">
+<a href="https://www.linkedin.com/in/felipe-gabriel-gomes-9194b7283/">
   <img src="https://img.shields.io/badge/LinkedIn-070052?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:felipeggomes80@gmail.com">
