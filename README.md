@@ -6,6 +6,7 @@
 
 <div align="center">
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-070052?style=for-the-badge&logo=githubpages&logoColor=white)](https://felipe-ggomes.github.io/Felipe_Apresentacao/)
 [![Read in English](https://img.shields.io/badge/Read%20in-English-3776AB?style=for-the-badge&logo=googletranslate&logoColor=white)](README.en.md)
 
 </div>
@@ -58,29 +59,26 @@ Agora estou estudando **FastAPI** e **Java**, e quero crescer como desenvolvedor
 
 </div>
 
-## Estatísticas no GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Felipe-GGomes&show_icons=true&hide_border=true&bg_color=00000000&title_color=3776AB&icon_color=3776AB&text_color=8b949e&count_private=true" alt="Estatísticas"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-GGomes&layout=compact&hide=jupyter%20notebook&hide_border=true&bg_color=00000000&title_color=3776AB&text_color=8b949e" alt="Linguagens mais usadas"/>
-
-<img src="https://streak-stats.demolab.com?user=Felipe-GGomes&hide_border=true&background=00000000&stroke=3776AB&ring=3776AB&fire=3776AB&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e" alt="Sequência de commits"/>
-
-</div>
-
 ## Projetos
 
-- [Xadrez Escolar](https://github.com/Felipe-GGomes/Xadrez-Escolar): gestão de torneios de xadrez (Java, Hibernate, PostgreSQL)
-- [Delivery em React](https://github.com/Felipe-GGomes/Projeto-React-ADS-Delivery): app web de delivery (React)
-- [SoluGit](https://github.com/Felipe-GGomes/ic-solugit-parte-2-classificador): minha IC, classificador de commits (Python, ML)
-- [Apagão na Cidade](https://github.com/Felipe-GGomes/apagao-na-cidade): jogo com grafos (C)
-- [Monte Carlo em Java](https://github.com/Felipe-GGomes/Monte-Carlo-Java) e [To-do em PHP](https://github.com/Felipe-GGomes/to-do-php)
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [Xadrez Escolar](https://github.com/Felipe-GGomes/Xadrez-Escolar) | Gestão de torneios e ranking de xadrez para escolas | Java 21, JPA/Hibernate, PostgreSQL |
+| [SoluGit](https://github.com/Felipe-GGomes/ic-solugit-parte-2-classificador) | Minha IC: classifica commits como corretivos ou evolutivos (88% de acurácia) | Python, scikit-learn, SBERT |
+| [Claudinho](https://github.com/Felipe-GGomes/Claudinho-Mascote) | Mascote de mesa em pixel art que reage ao Claude | Python, tkinter |
+| [Delivery em React](https://github.com/Felipe-GGomes/Projeto-React-ADS-Delivery) | App web de delivery, feito em dupla | React, Vite |
+| [Apagão na Cidade](https://github.com/Felipe-GGomes/apagao-na-cidade) | Jogo de console com grafos (DFS e Prim) | C |
+| [Portfólio](https://github.com/Felipe-GGomes/Felipe_Apresentacao) | Este site, com tema claro e escuro e PT/EN | React, Vite |
+
+Também: [Monte Carlo em Java](https://github.com/Felipe-GGomes/Monte-Carlo-Java) e [To-do em PHP](https://github.com/Felipe-GGomes/to-do-php).
 
 ## Contato
 
 <div align="center">
 
+<a href="https://felipe-ggomes.github.io/Felipe_Apresentacao/">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio-070052?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/>
+</a>
 <a href="https://www.linkedin.com/in/felipe-gabriel-gomes-9194b7283/">
   <img src="https://img.shields.io/badge/LinkedIn-070052?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
